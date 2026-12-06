@@ -68,7 +68,7 @@ On-prem Active Directory synchronized to Microsoft Entra ID, delegated administr
 #### Microsoft 365 & Salesforce SSO / RBAC
 Okta-to-Salesforce SAML SSO with Federation ID mapping, Microsoft 365 licensing, and a Salesforce role hierarchy, profiles, and permission sets for HR users. Includes the SSO error I troubleshot and fixed.
 
-➡️ [View M365 & Salesforce Project](https://github.com/MICKYSOFT101/Microsoft-365-Salesforce-Application-Deployment-and-SSO-configuration.)
+➡️ [View M365 & Salesforce Project](https://github.com/MICKYSOFT101/Microsoft-365-Salesforce-Application-Deployment-and-SSO-Configuration)
 
 #### Role-Based Access Control (RBAC) Lab
 HR security groups in Active Directory, a shared HR folder with Modify access for managers and Read-only access for staff, permission testing, and synchronization to Microsoft Entra ID.
