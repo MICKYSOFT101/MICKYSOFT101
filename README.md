@@ -61,39 +61,39 @@ My labs simulate an enterprise environment (the fictional company **Mocorperate*
 #### Hybrid IAM, PIM & Sentinel Identity Monitoring Lab
 On-prem Active Directory synchronized to Microsoft Entra ID, delegated administration, group-based access control, Entra PIM just-in-time access with MFA, and Sentinel investigation of sign-in and PIM audit activity with KQL.
 
-➡️ [View PIM/PAM Lab](https://github.com/Tigerlove101/Microsoft-Entra-ID-PIM-PAM-Hands-On-Lab)
+➡️ [View PIM/PAM Lab](https://github.com/MICKYSOFT101/Microsoft-Entra-ID-PIM-PAM-Hands-On-Lab)
 
 #### Microsoft 365 & Salesforce SSO / RBAC
 Okta-to-Salesforce SAML SSO with Federation ID mapping, Microsoft 365 licensing, and a Salesforce role hierarchy, profiles, and permission sets for HR users. Includes the SSO error I troubleshot and fixed.
 
-➡️ [View M365 & Salesforce Project](https://github.com/Tigerlove101/Microsoft-365-Salesforce-Application-Deployment-and-SSO-configuration.)
+➡️ [View M365 & Salesforce Project](https://github.com/MICKYSOFT101/Microsoft-365-Salesforce-Application-Deployment-and-SSO-configuration.)
 
 #### Role-Based Access Control (RBAC) Lab
 HR security groups in Active Directory, a shared HR folder with Modify access for managers and Read-only access for staff, permission testing, and synchronization to Microsoft Entra ID.
 
-➡️ [View RBAC Lab](https://github.com/Tigerlove101/IAM-Role-Based-Access-Control-RBAC-Lab)
+➡️ [View RBAC Lab](https://github.com/MICKYSOFT101/IAM-Role-Based-Access-Control-RBAC-Lab)
 
 ### Security Operations
 
 #### Wazuh SOC Home Lab
 SOC environment using Wazuh, Active Directory, Windows endpoints, Sysmon, Ubuntu Server, and pfSense. Includes a full investigation of a simulated brute-force attack that triggered an account lockout.
 
-➡️ [View Wazuh SOC Lab](https://github.com/Tigerlove101/wazuh-soc-home-lab)
+➡️ [View Wazuh SOC Lab](https://github.com/MICKYSOFT101/wazuh-soc-home-lab)
 
 #### Detection Engineering in Microsoft Sentinel
 Custom Sentinel analytics rules for brute-force and password-guessing attacks, attack simulation, incident triage, and investigation, mapped to MITRE ATT&CK.
 
-➡️ [View Detection Engineering](https://github.com/Tigerlove101/Detection-Engineering)
+➡️ [View Detection Engineering](https://github.com/MICKYSOFT101/Detection-Engineering)
 
 #### Azure Arc Onboarding: On-Prem Logs to Sentinel
 Group Policy deployment of the Azure Arc agent to domain-joined machines, Azure Monitor Agent and Data Collection Rules, and validation of Windows Security events in Sentinel. Includes the ingestion problems I hit and how I fixed them.
 
-➡️ [View Azure Arc Project](https://github.com/Tigerlove101/Onboarding-On-Prem-Windows-Servers-to-Azure-Arc-at-Scale-Using-Group-Policy)
+➡️ [View Azure Arc Project](https://github.com/MICKYSOFT101/Onboarding-On-Prem-Windows-Servers-to-Azure-Arc-at-Scale-Using-Group-Policy)
 
 #### Phishing Email Analysis
 Investigation of a real phishing sample impersonating Microsoft: header analysis, domain and link reputation checks, social engineering breakdown, and defensive recommendations.
 
-➡️ [View Phishing Analysis](https://github.com/Tigerlove101/Phishing-email-analysis)
+➡️ [View Phishing Analysis](https://github.com/MICKYSOFT101/Phishing-email-analysis)
 
 ---
 
@@ -129,6 +129,6 @@ I'm building practical experience toward a role in **IAM / Tier 1 SOC / Security
 ## 📫 Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/michael-ayodele-430523335)
-- [GitHub](https://github.com/Tigerlove101)
+- [GitHub](https://github.com/MICKYSOFT101)
 
 > **Build it. Break it. Investigate it. Document it.**
