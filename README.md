@@ -1,8 +1,8 @@
 # Hi, I'm Michael Ayodele 👋
 
-### Aspiring Tier 1 SOC Analyst | SIEM | Threat Detection | IAM
+### Aspiring Tier 1 SOC Analyst | IAM Analyst | SIEM | Threat Detection | Identity Security
 
-I'm an aspiring cybersecurity professional building hands-on labs to develop practical experience in security operations, threat detection, incident investigation, identity and access management, and Windows and network security.
+I'm an aspiring cybersecurity professional building hands-on labs to develop practical experience in security operations, identity and access management, threat detection, incident investigation, and Windows and network security.
 
 I learn by building, testing, investigating, and documenting realistic security scenarios in my own lab environments.
 
@@ -10,7 +10,16 @@ I learn by building, testing, investigating, and documenting realistic security 
 
 ## 🛡️ What I'm Building
 
-My labs simulate an enterprise environment where I generate security events, collect telemetry, investigate alerts, and document findings from a SOC analyst perspective.
+My labs simulate an enterprise environment (the fictional company **Mocorperate**) where I manage identities and access, generate security events, collect telemetry, investigate alerts, and document findings.
+
+### 🔐 Identity & Access Management
+- Hybrid identity: on-prem Active Directory synchronized to Microsoft Entra ID with Entra Cloud Sync
+- Role-based access control (RBAC) with AD security groups and NTFS/share permissions
+- Delegated administration and privilege revocation
+- Microsoft Entra Privileged Identity Management (PIM): just-in-time role activation, expiration, and MFA
+- SAML 2.0 single sign-on from Okta to Salesforce (Federation ID mapping)
+- Microsoft 365 user and license management
+- Salesforce roles, profiles, and permission sets for least-privilege access
 
 ### 🔎 Security Operations & SIEM
 - Wazuh and Microsoft Sentinel home labs
@@ -27,10 +36,9 @@ My labs simulate an enterprise environment where I generate security events, col
 - User, group, and privileged group change monitoring
 - Process creation and PowerShell activity analysis
 
-### ☁️ Microsoft Security & Identity
-- Microsoft Entra ID and Entra Cloud Sync
+### ☁️ Microsoft Cloud Security
 - Azure Arc, Azure Monitor Agent, and Data Collection Rules
-- KQL queries and identity/access monitoring
+- Log Analytics and KQL queries for identity and access monitoring
 
 ### 🌐 Network Security
 - pfSense firewall and rule configuration
@@ -48,38 +56,54 @@ My labs simulate an enterprise environment where I generate security events, col
 
 ## 🔬 Featured Projects
 
-### Wazuh SOC Home Lab
-Enterprise-style SOC environment using Wazuh, Active Directory, Windows endpoints, Sysmon, Ubuntu Server, and pfSense. Covers authentication events, endpoint monitoring, custom detection rules, dashboards, and alert investigation.
+### Identity & Access Management
+
+#### Hybrid IAM, PIM & Sentinel Identity Monitoring Lab
+On-prem Active Directory synchronized to Microsoft Entra ID, delegated administration, group-based access control, Entra PIM just-in-time access with MFA, and Sentinel investigation of sign-in and PIM audit activity with KQL.
+
+➡️ [View PIM/PAM Lab](https://github.com/Tigerlove101/Microsoft-Entra-ID-PIM-PAM-Hands-On-Lab)
+
+#### Microsoft 365 & Salesforce SSO / RBAC
+Okta-to-Salesforce SAML SSO with Federation ID mapping, Microsoft 365 licensing, and a Salesforce role hierarchy, profiles, and permission sets for HR users. Includes the SSO error I troubleshot and fixed.
+
+➡️ [View M365 & Salesforce Project](https://github.com/Tigerlove101/Microsoft-365-Salesforce-Application-Deployment-and-SSO-configuration.)
+
+#### Role-Based Access Control (RBAC) Lab
+HR security groups in Active Directory, a shared HR folder with Modify access for managers and Read-only access for staff, permission testing, and synchronization to Microsoft Entra ID.
+
+➡️ [View RBAC Lab](https://github.com/Tigerlove101/IAM-Role-Based-Access-Control-RBAC-Lab)
+
+### Security Operations
+
+#### Wazuh SOC Home Lab
+SOC environment using Wazuh, Active Directory, Windows endpoints, Sysmon, Ubuntu Server, and pfSense. Includes a full investigation of a simulated brute-force attack that triggered an account lockout.
 
 ➡️ [View Wazuh SOC Lab](https://github.com/Tigerlove101/wazuh-soc-home-lab)
 
-### Microsoft Sentinel SOC Lab
-Sentinel environment collecting and investigating telemetry from an on-premises Windows/Active Directory lab using Entra Cloud Sync, Azure Arc, Azure Monitor Agent, Data Collection Rules, and KQL.
+#### Detection Engineering in Microsoft Sentinel
+Custom Sentinel analytics rules for brute-force and password-guessing attacks, attack simulation, incident triage, and investigation, mapped to MITRE ATT&CK.
 
-➡️ [View Sentinel Lab](https://github.com/Tigerlove101/Detection-Engineering)
+➡️ [View Detection Engineering](https://github.com/Tigerlove101/Detection-Engineering)
 
-### Active Directory Security Lab
-Enterprise-style AD environment for practicing identity security and Windows logging. Investigations include successful and failed logons, account lockouts, user creation/deletion, group membership changes, privileged account activity, process creation, and PowerShell activity.
+#### Azure Arc Onboarding: On-Prem Logs to Sentinel
+Group Policy deployment of the Azure Arc agent to domain-joined machines, Azure Monitor Agent and Data Collection Rules, and validation of Windows Security events in Sentinel. Includes the ingestion problems I hit and how I fixed them.
 
-➡️ [View Active Directory Lab](https://github.com/Tigerlove101/active-directory-security-lab)
+➡️ [View Azure Arc Project](https://github.com/Tigerlove101/Onboarding-On-Prem-Windows-Servers-to-Azure-Arc-at-Scale-Using-Group-Policy)
 
-### Network Security Lab
-Segmented network built with pfSense, VLANs, WireGuard, Windows and Linux systems, and centralized logging. Covers firewall configuration, network isolation, VPN connectivity, and traffic analysis.
+#### Phishing Email Analysis
+Investigation of a real phishing sample impersonating Microsoft: header analysis, domain and link reputation checks, social engineering breakdown, and defensive recommendations.
 
-➡️ [View Network Security Lab](https://github.com/Tigerlove101/network-security-pfsense-lab)
-
-### Phishing Email Analysis
-Investigation of suspicious emails: headers, sender information, SPF/DKIM/DMARC, URLs and domains, attachments, file hashes, indicators of compromise, analyst findings, and recommended response.
-
-➡️ [View Phishing Analysis](https://github.com/Tigerlove101/phishing-email-analysis)
+➡️ [View Phishing Analysis](https://github.com/Tigerlove101/Phishing-email-analysis)
 
 ---
 
 ## 🧰 Technologies & Tools
 
-**Security:** `Wazuh` `Microsoft Sentinel` `Sysmon` `pfSense` `Kali Linux` `BloodHound` `SharpHound`
+**Identity:** `Active Directory` `Microsoft Entra ID` `Entra Cloud Sync` `Entra PIM` `MFA` `Okta` `SAML 2.0` `Salesforce` `Microsoft 365` `Group Policy`
 
-**Microsoft:** `Active Directory` `Microsoft Entra ID` `Entra Cloud Sync` `Azure Arc` `Azure Monitor Agent` `KQL` `Group Policy` `PowerShell`
+**Security:** `Wazuh` `Microsoft Sentinel` `KQL` `Sysmon` `pfSense` `Kali Linux` `BloodHound` `SharpHound` `MITRE ATT&CK`
+
+**Microsoft Cloud:** `Azure Arc` `Azure Monitor Agent` `Data Collection Rules` `Log Analytics` `PowerShell`
 
 **Operating Systems:** `Windows 10/11` `Windows Server` `Ubuntu Server` `Kali Linux`
 
@@ -98,13 +122,13 @@ Alert → Triage → Who / What / Where / When / Why → Correlate Related Event
 
 ## 🎯 Career Goal
 
-I'm building practical experience toward a career in **Tier 1 SOC / Security Operations / IAM**. My portfolio focuses on demonstrating real skills through labs, investigations, documentation, and security monitoring. I'm also studying for CompTIA Security+.
+I'm building practical experience toward a role in **IAM / Tier 1 SOC / Security Operations**. My portfolio focuses on demonstrating real skills through labs, investigations, documentation, and security monitoring. I'm also studying for CompTIA Security+.
 
 ---
 
 ## 📫 Connect With Me
 
-- [LinkedIn](https://www.linkedin.com/in/YOUR-USERNAME)
+- [LinkedIn](https://www.linkedin.com/in/michael-ayodele-430523335)
 - [GitHub](https://github.com/Tigerlove101)
 
 > **Build it. Break it. Investigate it. Document it.**
