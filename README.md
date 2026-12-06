@@ -6,6 +6,8 @@ I'm an aspiring cybersecurity professional building hands-on labs to develop pra
 
 I learn by building, testing, investigating, and documenting realistic security scenarios in my own lab environments.
 
+🏅 **CompTIA Security+ certified**
+
 ---
 
 ## 🛡️ What I'm Building
@@ -99,6 +101,8 @@ Investigation of a real phishing sample impersonating Microsoft: header analysis
 
 ## 🧰 Technologies & Tools
 
+**Certifications:** `CompTIA Security+` `Google Cybersecurity Professional Certificate`
+
 **Identity:** `Active Directory` `Microsoft Entra ID` `Entra Cloud Sync` `Entra PIM` `MFA` `Okta` `SAML 2.0` `Salesforce` `Microsoft 365` `Group Policy`
 
 **Security:** `Wazuh` `Microsoft Sentinel` `KQL` `Sysmon` `pfSense` `Kali Linux` `BloodHound` `SharpHound` `MITRE ATT&CK`
@@ -122,7 +126,7 @@ Alert → Triage → Who / What / Where / When / Why → Correlate Related Event
 
 ## 🎯 Career Goal
 
-I'm building practical experience toward a role in **IAM / Tier 1 SOC / Security Operations**. My portfolio focuses on demonstrating real skills through labs, investigations, documentation, and security monitoring. I'm also studying for CompTIA Security+.
+I'm building practical experience toward a role in **IAM / Tier 1 SOC / Security Operations**. My portfolio focuses on demonstrating real skills through labs, investigations, documentation, and security monitoring. I hold the CompTIA Security+ certification.
 
 ---
 
